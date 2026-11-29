@@ -384,8 +384,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   magnetClaw: {fileID: 1873741312}
   clawMovement: {fileID: 1873741311}
+<<<<<<< Updated upstream
   audioSource: {fileID: 0}
   captureButtonSFX: {fileID: 0}
+=======
+  audioSource: {fileID: 1399451218}
+  captureButtonSFX: {fileID: 8300000, guid: ee5f128d06fece54c8f054c8e3ee55c9, type: 3}
+>>>>>>> Stashed changes
 --- !u!1 &194093230
 GameObject:
   m_ObjectHideFlags: 0
@@ -4619,8 +4624,13 @@ MonoBehaviour:
   spawnMinX: -4
   spawnMaxX: 4
   spawnY: 6
+<<<<<<< Updated upstream
   audioSource: {fileID: 0}
   spawnSound: {fileID: 0}
+=======
+  audioSource: {fileID: 1399451218}
+  spawnSound: {fileID: 8300000, guid: b91dff174b529044a85bba681e911967, type: 3}
+>>>>>>> Stashed changes
 --- !u!4 &1492486055
 Transform:
   m_ObjectHideFlags: 0
