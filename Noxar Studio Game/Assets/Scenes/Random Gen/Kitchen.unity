@@ -4359,7 +4359,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   cowPlushItem: {fileID: 11400000, guid: 6a8664e1c2d264e48a06b201c61b8199, type: 2}
-  cowPlushObject: {fileID: 1825697922}
+  cowPlushObject: {fileID: 1515949349}
 --- !u!4 &1537471518
 Transform:
   m_ObjectHideFlags: 0

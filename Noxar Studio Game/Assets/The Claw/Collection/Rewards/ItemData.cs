@@ -27,6 +27,9 @@ public class ItemData : ScriptableObject
     [Header("Equipment")]
     public EquipmentSlot equipmentSlot;
 
+    [Header("Kitchen Decoration")]
+    public bool isKitchenDecoration = false;
+
     [Header("Unlock Status")]
     [System.NonSerialized]
     public bool isUnlocked = false;

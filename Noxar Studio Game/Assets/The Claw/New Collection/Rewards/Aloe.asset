@@ -17,5 +17,6 @@ MonoBehaviour:
   itemDescription: Just an Aloe plant
   rarity: 0
   equipmentSlot: 2
+  isKitchenDecoration: 1
   idleAnimation: {fileID: 0}
   movementAnimation: {fileID: 0}

@@ -167,5 +167,9 @@ public class ItemCollectionUI : MonoBehaviour
             selectedItem.itemName +
             " successfully sent to ItemEquipmentManager!"
         );
+        
+        // Hide the Equip button after equipping.
+        if (equipButton != null)
+            equipButton.SetActive(false);
     }
 }

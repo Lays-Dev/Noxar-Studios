@@ -1,3 +1,4 @@
+
 using UnityEngine;
 
 public class KitchenEquippedReward : MonoBehaviour
@@ -8,57 +9,62 @@ public class KitchenEquippedReward : MonoBehaviour
     [Header("Kitchen Object")]
     public GameObject cowPlushObject;
 
+    private void OnEnable()
+    {
+        // Listen for equipment changes.
+        if (ItemEquipmentManager.Instance != null)
+        {
+            ItemEquipmentManager.Instance.OnEquipmentChanged
+                += CheckEquippedReward;
+        }
+    }
+
     private void Start()
     {
-        Debug.Log("===== KITCHEN EQUIPMENT CHECK STARTED =====");
+        // Check the equipment when the Kitchen loads.
+        CheckEquippedReward();
+    }
 
+    private void OnDisable()
+    {
+        // Stop listening when this checker is disabled.
+        if (ItemEquipmentManager.Instance != null)
+        {
+            ItemEquipmentManager.Instance.OnEquipmentChanged
+                -= CheckEquippedReward;
+        }
+    }
+
+    public void CheckEquippedReward()
+    {
         if (ItemEquipmentManager.Instance == null)
         {
-            Debug.LogError("ERROR: ItemEquipmentManager.Instance is NULL!");
+            Debug.LogError("ItemEquipmentManager not found!");
             return;
         }
 
         if (cowPlushItem == null)
         {
-            Debug.LogError("ERROR: Cow Plush ItemData is NOT assigned!");
+            Debug.LogError("Reward ItemData is not assigned!");
             return;
         }
 
         if (cowPlushObject == null)
         {
-            Debug.LogError("ERROR: Cow Plush GameObject is NOT assigned!");
+            Debug.LogError("Kitchen reward GameObject is not assigned!");
             return;
         }
 
-        // Print which item is currently stored in the Cow Plush slot.
-        ItemData equippedItem =
-            ItemEquipmentManager.Instance.GetEquippedItem(cowPlushItem.equipmentSlot);
-
-        Debug.Log("Kitchen Item Name: " + cowPlushItem.itemName);
-        Debug.Log("Kitchen Item Slot: " + cowPlushItem.equipmentSlot);
-
-        if (equippedItem == null)
-        {
-            Debug.LogWarning("NOTHING IS EQUIPPED IN THIS SLOT!");
-        }
-        else
-        {
-            Debug.Log("Currently Equipped Item: " + equippedItem.itemName);
-            Debug.Log("Equipped Item Asset: " + equippedItem.name);
-            Debug.Log("Kitchen Item Asset: " + cowPlushItem.name);
-            Debug.Log("Same Asset Reference: " + (equippedItem == cowPlushItem));
-        }
-
-        // Compare the actual equipped item to the Cow Plush.
+        // Use IsEquipped instead of checking the old slot dictionary.
         bool isEquipped =
             ItemEquipmentManager.Instance.IsEquipped(cowPlushItem);
 
-        Debug.Log("FINAL RESULT - Cow Plush Equipped: " + isEquipped);
-
+        // Activate or deactivate the Kitchen object.
         cowPlushObject.SetActive(isEquipped);
 
-        Debug.Log("Cow Plush Object Active: " + cowPlushObject.activeSelf);
-
-        Debug.Log("===== KITCHEN EQUIPMENT CHECK FINISHED =====");
+        Debug.Log(
+            cowPlushItem.itemName +
+            " Kitchen Object Active: " + isEquipped
+        );
     }
 }

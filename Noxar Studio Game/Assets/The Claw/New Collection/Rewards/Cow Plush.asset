@@ -17,5 +17,6 @@ MonoBehaviour:
   itemDescription: A cute Cow Plush
   rarity: 3
   equipmentSlot: 2
+  isKitchenDecoration: 1
   idleAnimation: {fileID: 0}
   movementAnimation: {fileID: 0}

@@ -17,5 +17,6 @@ MonoBehaviour:
   itemDescription: A Jukebox, to bad it doesn't work anymore.
   rarity: 1
   equipmentSlot: 2
+  isKitchenDecoration: 1
   idleAnimation: {fileID: 0}
   movementAnimation: {fileID: 0}
