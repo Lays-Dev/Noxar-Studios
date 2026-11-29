@@ -384,8 +384,13 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   magnetClaw: {fileID: 1873741312}
   clawMovement: {fileID: 1873741311}
+<<<<<<< Updated upstream
   audioSource: {fileID: 0}
+  captureButtonSFX: {fileID: 0}
+=======
+  audioSource: {fileID: 1399451218}
   captureButtonSFX: {fileID: 8300000, guid: ee5f128d06fece54c8f054c8e3ee55c9, type: 3}
+>>>>>>> Stashed changes
 --- !u!1 &194093230
 GameObject:
   m_ObjectHideFlags: 0
@@ -1016,8 +1021,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Close
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
-  m_sharedMaterial: {fileID: -7062072118137823072, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -1047,7 +1052,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -1624,8 +1629,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.023000002, y: 0.7713704}
   m_AnchorMax: {x: 0.1456875, y: 0.85662967}
-  m_AnchoredPosition: {x: 14.147827, y: -64.4725}
-  m_SizeDelta: {x: 2754.375, y: 1037.7761}
+  m_AnchoredPosition: {x: -2.5, y: -3}
+  m_SizeDelta: {x: 2452.3228, y: 958.0001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &581706854
 MonoBehaviour:
@@ -4501,8 +4506,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Cosmetics
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
-  m_sharedMaterial: {fileID: -7062072118137823072, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -4526,13 +4531,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 340.4
-  m_fontSizeBase: 340.4
+  m_fontSize: 464.32
+  m_fontSizeBase: 464.32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -4619,8 +4624,13 @@ MonoBehaviour:
   spawnMinX: -4
   spawnMaxX: 4
   spawnY: 6
+<<<<<<< Updated upstream
   audioSource: {fileID: 0}
+  spawnSound: {fileID: 0}
+=======
+  audioSource: {fileID: 1399451218}
   spawnSound: {fileID: 8300000, guid: b91dff174b529044a85bba681e911967, type: 3}
+>>>>>>> Stashed changes
 --- !u!4 &1492486055
 Transform:
   m_ObjectHideFlags: 0
@@ -5209,8 +5219,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Cosmetic Collected!
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
-  m_sharedMaterial: {fileID: -7062072118137823072, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5483,8 +5493,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Cancel
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
-  m_sharedMaterial: {fileID: -7062072118137823072, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5514,7 +5524,7 @@ MonoBehaviour:
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -5815,8 +5825,8 @@ MonoBehaviour:
       m_Calls: []
   m_text: Purchase
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
-  m_sharedMaterial: {fileID: -7062072118137823072, guid: fb03cebc81e3a8d45ba4e71dc6cd0a4f, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
@@ -5840,13 +5850,13 @@ MonoBehaviour:
   m_faceColor:
     serializedVersion: 2
     rgba: 4294967295
-  m_fontSize: 400.3
-  m_fontSizeBase: 400.3
+  m_fontSize: 464.32
+  m_fontSizeBase: 464.32
   m_fontWeight: 400
   m_enableAutoSizing: 0
   m_fontSizeMin: 18
   m_fontSizeMax: 72
-  m_fontStyle: 1
+  m_fontStyle: 0
   m_HorizontalAlignment: 2
   m_VerticalAlignment: 512
   m_textAlignment: 65535
@@ -7104,8 +7114,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.023000002, y: 0.6646667}
   m_AnchorMax: {x: 0.1456875, y: 0.74711114}
-  m_AnchoredPosition: {x: 14.147827, y: -72.8049}
-  m_SizeDelta: {x: 2754.375, y: 1040.773}
+  m_AnchoredPosition: {x: -2.5, y: -2.5}
+  m_SizeDelta: {x: 2452.3228, y: 961.0001}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1995070117
 MonoBehaviour:
