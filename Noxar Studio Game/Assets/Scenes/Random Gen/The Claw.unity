@@ -385,7 +385,7 @@ MonoBehaviour:
   magnetClaw: {fileID: 1873741312}
   clawMovement: {fileID: 1873741311}
   audioSource: {fileID: 0}
-  captureButtonSFX: {fileID: 0}
+  captureButtonSFX: {fileID: 8300000, guid: ee5f128d06fece54c8f054c8e3ee55c9, type: 3}
 --- !u!1 &194093230
 GameObject:
   m_ObjectHideFlags: 0
@@ -1624,7 +1624,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.023000002, y: 0.7713704}
   m_AnchorMax: {x: 0.1456875, y: 0.85662967}
-  m_AnchoredPosition: {x: 14.147888, y: -64.4725}
+  m_AnchoredPosition: {x: 14.147827, y: -64.4725}
   m_SizeDelta: {x: 2754.375, y: 1037.7761}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &581706854
@@ -4620,7 +4620,7 @@ MonoBehaviour:
   spawnMaxX: 4
   spawnY: 6
   audioSource: {fileID: 0}
-  spawnSound: {fileID: 0}
+  spawnSound: {fileID: 8300000, guid: b91dff174b529044a85bba681e911967, type: 3}
 --- !u!4 &1492486055
 Transform:
   m_ObjectHideFlags: 0
@@ -7104,7 +7104,7 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.023000002, y: 0.6646667}
   m_AnchorMax: {x: 0.1456875, y: 0.74711114}
-  m_AnchoredPosition: {x: 14.147888, y: -72.8049}
+  m_AnchoredPosition: {x: 14.147827, y: -72.8049}
   m_SizeDelta: {x: 2754.375, y: 1040.773}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &1995070117
