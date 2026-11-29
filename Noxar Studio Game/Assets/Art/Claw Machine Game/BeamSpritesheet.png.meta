@@ -1,0 +1,531 @@
+fileFormatVersion: 2
+guid: ed6789acd51930c418571c540eb7d5e7
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 6324346757727956451
+    second: BeamSpritesheet_0
+  - first:
+      213: -4499124366697398424
+    second: BeamSpritesheet_1
+  - first:
+      213: -2282607454945695411
+    second: BeamSpritesheet_2
+  - first:
+      213: 2559359553696789733
+    second: BeamSpritesheet_3
+  - first:
+      213: -6793235531655208605
+    second: BeamSpritesheet_4
+  - first:
+      213: 4630709763980901748
+    second: BeamSpritesheet_5
+  - first:
+      213: -8201786091444102450
+    second: BeamSpritesheet_6
+  - first:
+      213: -8970280160281354466
+    second: BeamSpritesheet_7
+  - first:
+      213: -7168344126665716528
+    second: BeamSpritesheet_8
+  - first:
+      213: -8290200927061305616
+    second: BeamSpritesheet_9
+  - first:
+      213: -6138025483948147921
+    second: BeamSpritesheet_10
+  - first:
+      213: 8185883358423492493
+    second: BeamSpritesheet_11
+  - first:
+      213: -3682435812769662428
+    second: BeamSpritesheet_12
+  - first:
+      213: 1238343729264160902
+    second: BeamSpritesheet_13
+  - first:
+      213: 936176815341538605
+    second: BeamSpritesheet_14
+  - first:
+      213: 5218807493439459261
+    second: BeamSpritesheet_15
+  - first:
+      213: 6720646306545693868
+    second: BeamSpritesheet_16
+  - first:
+      213: -8750378209032106874
+    second: BeamSpritesheet_17
+  - first:
+      213: 5631079345906308082
+    second: BeamSpritesheet_18
+  - first:
+      213: -8385297793215779411
+    second: BeamSpritesheet_19
+  - first:
+      213: 1935949113743948696
+    second: BeamSpritesheet_20
+  - first:
+      213: 4316389405851540766
+    second: BeamSpritesheet_21
+  - first:
+      213: -3920382337721986208
+    second: BeamSpritesheet_22
+  - first:
+      213: -2533107820936948561
+    second: BeamSpritesheet_23
+  - first:
+      213: -2659722271735729257
+    second: BeamSpritesheet_24
+  - first:
+      213: 7972015681194731690
+    second: BeamSpritesheet_25
+  - first:
+      213: -217957552912816617
+    second: BeamSpritesheet_26
+  - first:
+      213: 1707636633248703653
+    second: BeamSpritesheet_27
+  - first:
+      213: 348586162702178987
+    second: BeamSpritesheet_28
+  - first:
+      213: -2938823869955952733
+    second: BeamSpritesheet_29
+  - first:
+      213: -1967270205463369102
+    second: BeamSpritesheet_30
+  - first:
+      213: -6598604470667675075
+    second: BeamSpritesheet_31
+  - first:
+      213: -6885922944623877964
+    second: BeamSpritesheet_32
+  - first:
+      213: -1796659467059894775
+    second: BeamSpritesheet_33
+  - first:
+      213: 1896685569503666630
+    second: BeamSpritesheet_34
+  - first:
+      213: -3953142477977666866
+    second: BeamSpritesheet_35
+  - first:
+      213: 2193318232593693272
+    second: BeamSpritesheet_36
+  - first:
+      213: 6626984848514575486
+    second: BeamSpritesheet_37
+  - first:
+      213: 2027885420590601170
+    second: BeamSpritesheet_38
+  - first:
+      213: -5498816157067950985
+    second: BeamSpritesheet_39
+  - first:
+      213: -1664706637486883148
+    second: BeamSpritesheet_40
+  - first:
+      213: -5859572472267566096
+    second: BeamSpritesheet_41
+  - first:
+      213: 6673934271269606627
+    second: BeamSpritesheet_42
+  - first:
+      213: -2299285389087520084
+    second: BeamSpritesheet_43
+  - first:
+      213: 7122135795485785027
+    second: BeamSpritesheet_44
+  - first:
+      213: -6800376591750539231
+    second: BeamSpritesheet_45
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: BeamSpritesheet_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eda4ca4ed794c750800000000000000
+      internalID: 6324346757727956451
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_1
+      rect:
+        serializedVersion: 2
+        x: 512
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 86f72b2d936ef81c0800000000000000
+      internalID: -4499124366697398424
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_2
+      rect:
+        serializedVersion: 2
+        x: 1024
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d49ad4e0d9c8250e0800000000000000
+      internalID: -2282607454945695411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_3
+      rect:
+        serializedVersion: 2
+        x: 1536
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5e4799a34fba48320800000000000000
+      internalID: 2559359553696789733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_4
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361212ca64499b1a0800000000000000
+      internalID: -6793235531655208605
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_5
+      rect:
+        serializedVersion: 2
+        x: 2560
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47db30ceef5934040800000000000000
+      internalID: 4630709763980901748
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_6
+      rect:
+        serializedVersion: 2
+        x: 3072
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eca1cb731076d2e80800000000000000
+      internalID: -8201786091444102450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_7
+      rect:
+        serializedVersion: 2
+        x: 3584
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1f12b688b9238380800000000000000
+      internalID: -8970280160281354466
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_8
+      rect:
+        serializedVersion: 2
+        x: 4096
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0dc055e0ffce48c90800000000000000
+      internalID: -7168344126665716528
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_9
+      rect:
+        serializedVersion: 2
+        x: 4608
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f695e12e2a43fc80800000000000000
+      internalID: -8290200927061305616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_10
+      rect:
+        serializedVersion: 2
+        x: 5120
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2bb9fec75a51daa0800000000000000
+      internalID: -6138025483948147921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: BeamSpritesheet_11
+      rect:
+        serializedVersion: 2
+        x: 5632
+        y: 4
+        width: 512
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d872d973b891a9170800000000000000
+      internalID: 8185883358423492493
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 65b2e8b4f1360a84ea33034acf35b196
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      BeamSpritesheet_0: 6324346757727956451
+      BeamSpritesheet_1: -4499124366697398424
+      BeamSpritesheet_10: -6138025483948147921
+      BeamSpritesheet_11: 8185883358423492493
+      BeamSpritesheet_2: -2282607454945695411
+      BeamSpritesheet_3: 2559359553696789733
+      BeamSpritesheet_4: -6793235531655208605
+      BeamSpritesheet_5: 4630709763980901748
+      BeamSpritesheet_6: -8201786091444102450
+      BeamSpritesheet_7: -8970280160281354466
+      BeamSpritesheet_8: -7168344126665716528
+      BeamSpritesheet_9: -8290200927061305616
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
