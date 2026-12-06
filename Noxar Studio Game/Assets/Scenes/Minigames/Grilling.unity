@@ -299,9 +299,53 @@ PrefabInstance:
       propertyPath: m_LocalEulerAnglesHint.z
       value: 0
       objectReference: {fileID: 0}
+    - target: {fileID: 574681311147706982, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1328163885126573975, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 553fa2df442cb834bbfb34ce4af15cbf, type: 3}
+    - target: {fileID: 1328163885126573975, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1328163885126573975, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1328163885126573975, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 1565186143135766075, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Enabled
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159476002662420996, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Sprite
+      value: 
+      objectReference: {fileID: 21300000, guid: 553fa2df442cb834bbfb34ce4af15cbf, type: 3}
+    - target: {fileID: 6159476002662420996, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.b
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159476002662420996, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.g
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 6159476002662420996, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_Color.r
+      value: 1
+      objectReference: {fileID: 0}
     - target: {fileID: 6489086439972893419, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
       propertyPath: m_Name
       value: Grilling Canvas
+      objectReference: {fileID: 0}
+    - target: {fileID: 6489086439972893419, guid: e1e157debbf756f4fa1f2401e238289f, type: 3}
+      propertyPath: m_IsActive
+      value: 1
       objectReference: {fileID: 0}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
