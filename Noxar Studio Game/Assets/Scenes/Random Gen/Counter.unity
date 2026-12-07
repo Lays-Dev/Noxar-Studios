@@ -4172,7 +4172,7 @@ MonoBehaviour:
   - {fileID: 11400000, guid: 4265571b6ffbecb4f874d6c5e80ace51, type: 2}
   - {fileID: 11400000, guid: 4a4ee2b7a6482424db7ab7421f9fc8cb, type: 2}
   minMinigames: 1
-  maxMinigames: 1
+  maxMinigames: 3
   phoneMinigame: {fileID: 11400000, guid: 2ca25f086adf8464bb77a0e8a58ec522, type: 2}
   phonePatronName: Phone
   deliveryMinigame: {fileID: 11400000, guid: 2ca25f086adf8464bb77a0e8a58ec522, type: 2}
